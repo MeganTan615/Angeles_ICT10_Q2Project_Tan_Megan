@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <title>Seatwork #1 - Science Club Candidate Checker</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@pyscript/core@0.7.31/dist/core.css">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@pyscript/core@0.7.31/dist/core.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand">
+    <div class="container justify-content-center flex-wrap">
+      <a class="nav-link px-2" href="index.html">Home</a>
+      <a class="nav-link px-2" href="creator.html">Meet the Creator</a>
+      <a class="nav-link px-2 active" href="science.html">Science Club Checker</a>
+      <a class="nav-link px-2" href="school.html">School Club Members</a>
+      <a class="nav-link px-2" href="element.html">Non-Metal Elements</a>
+    </div>
+  </nav>
+
+  <div class="container">
+
+      <h1>Science Club Candidate Checker</h1>
+      <p class="section-desc">Enter your first name and last name to verify if you are a member.</p>
+
+      <div class="project-card">
+
+        <input type="text" id="first_name" class="form-control mb-3" placeholder="First Name">
+        <input type="text" id="last_name" class="form-control" placeholder="Last Name">
+
+        <button type="button" class="btn main-btn" py-click="check_name">ENTER</button>
+
+        <p id="output" class="result-box"></p>
+
+      </div>
+
+  </div>
+
+  <script type="py" src="science.py"></script>
+
+</body>
+</html>

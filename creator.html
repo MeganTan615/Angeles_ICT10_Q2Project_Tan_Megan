@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <title>Meet the Creator</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@pyscript/core@0.7.31/dist/core.css">
+  <script type="module" src="https://cdn.jsdelivr.net/npm/@pyscript/core@0.7.31/dist/core.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+  <nav class="navbar navbar-expand">
+    <div class="container justify-content-center flex-wrap">
+      <a class="nav-link px-2" href="index.html">Home</a>
+      <a class="nav-link px-2 active" href="creator.html">Meet the Creator</a>
+      <a class="nav-link px-2" href="science.html">Science Club Checker</a>
+      <a class="nav-link px-2" href="school.html">School Club Members</a>
+      <a class="nav-link px-2" href="element.html">Non-Metal Elements</a>
+    </div>
+  </nav>
+
+  <div class="container">
+
+      <h1 >Meet the Creator</h1>
+      <p class="section-desc">A short profile of the student who made this project.</p>
+
+      <div class="project-card text-center">
+
+        <img src="myphoto.jpg" alt="Megan Tan" class="avatar">
+
+        <h3 id="creator-name" class="section-title"></h3>
+        <p id="creator-section" class="text-muted"></p>
+
+        <hr>
+
+        <h5>Hobbies</h5>
+        <ul id="hobbies-list" class="list-group list-group-flush text-start"></ul>
+
+        <hr>
+
+        <h5>Fun Fact</h5>
+        <p id="fun-fact" class="text-muted fst-italic"></p>
+
+      </div>
+
+  </div>
+
+  <script type="py" src="main.py"></script>
+
+</body>
+</html>
